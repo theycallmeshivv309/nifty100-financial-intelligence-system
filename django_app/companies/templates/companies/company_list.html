@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Companies</title>
+</head>
+<body>
+    <h1>Nifty100 Companies</h1>
+
+    <ul>
+        {% for company in companies %}
+            <li>
+                <a href="/company/{{ company.symbol }}/">
+                    {{ company.company_name }} ({{ company.symbol }})
+                </a>
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

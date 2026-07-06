@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ company.company_name }}</title>
+</head>
+<body>
+
+    <h1>{{ company.company_name }}</h1>
+    <p>Symbol: {{ company.symbol }}</p>
+    <p>Sector: {{ company.sector }}</p>
+
+    {% if health %}
+        <h2>ML Health Score</h2>
+        <p>Score: {{ health.health_score }}</p>
+        <p>Label: {{ health.health_label }}</p>
+    {% endif %}
+
+    <h2>Profit History</h2>
+
+    <table border="1">
+        <tr>
+            <th>Year</th>
+            <th>Sales</th>
+            <th>Net Profit</th>
+            <th>EPS</th>
+        </tr>
+
+        {% for row in profits %}
+        <tr>
+            <td>{{ row.year_label }}</td>
+            <td>{{ row.sales }}</td>
+            <td>{{ row.net_profit }}</td>
+            <td>{{ row.eps }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+</body>
+</html>
