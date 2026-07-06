@@ -9,7 +9,7 @@ SECRET_KEY = 'django-insecure-le(1)9f98-q+na0i=vp-j*ckk82$p1uqndh4r7o0we=z$8*a3s
 
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["*"]
 
 
 # Application definition
